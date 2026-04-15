@@ -80,7 +80,7 @@ EOF
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 main() {
-    local dlr='https://raw.githubusercontent.com/Red-print/Redprint/main/'
+    local dlr='https://raw.githubusercontent.com/growtoups/testreed/main/'
 
     detect_os
     check_ram
